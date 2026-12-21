@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naya-Indonesia Prototype (Mandy Copy)</title>
+<meta name="theme-color" content="#0e1b3a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+  #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#f4f7f7;font-family:Inter,system-ui,sans-serif;color:#0e1b3a;z-index:9999}
+  #boot .mark{font:800 34px/1 Manrope,Inter,sans-serif;letter-spacing:.18em}
+  #boot .mark i{font-style:normal;color:#6fc2b3}
+  #boot .bar{width:min(260px,70vw);height:6px;border-radius:99px;background:#dce7e6;overflow:hidden}
+  #boot .bar b{display:block;height:100%;width:4%;background:#6fc2b3;border-radius:99px;transition:width .2s}
+  #boot .lbl{font-size:13px;color:#516072}
+  #boot .err{max-width:320px;text-align:center;font-size:14px;color:#9b1c1c}
+</style>
+  <script type="module" crossorigin src="./assets/index-DmaqeTJY.r30.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DziNd17x.css">
+</head>
+<body>
+<div id="boot" role="status" aria-live="polite"><div class="mark">NAY<i>A</i></div><div class="bar"><b id="bootbar"></b></div><div class="lbl" id="bootlbl">Starting…</div></div>
+<div id="root"></div>
+</body>
+</html>
